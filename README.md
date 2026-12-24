@@ -6,18 +6,24 @@
 
 ---
 
-## Repository Structure
+## Lab Index
 
-```
-cv_sem_07/
-├── lab 1/          — Transfer Learning for Skin-Lesion Classification
-├── lab 2/          — Effect of Image Filtering on Classification
-├── LAB 3/          — Edge Detection Techniques & Classification Impact
-├── lab 5/          — Feature Extraction & Dimensionality Reduction
-├── lab 6/          — Landmark Recognition Using SIFT
-├── lab 7/          — HOG + Genetic Algorithm Feature Selection
-└── lab 4/   — Canny Edge Detection on Skin Lesion Images
-```
+| Lab | Notebook | Report / explanation |
+|---|---|---|
+| lab 1 | [lab_1.ipynb](lab%201/lab_1.ipynb) | [results_explanation.md](lab%201/results_explanation.md) |
+| lab 2 | [lab 2.ipynb](lab%202/lab%202.ipynb) | [explanation.md](lab%202/explanation.md) |
+| LAB 3 | [lab_3.ipynb](LAB%203/lab_3.ipynb) | [Lab_03_Report.md](LAB%203/Lab_03_Report.md) |
+| lab 4 | [canny-edge-det-on-skin-lesion.ipynb](lab%204/canny-edge-det-on-skin-lesion.ipynb) | [results.md](lab%204/results.md) |
+| lab 5 | [lab05.ipynb](lab%205/lab05.ipynb) | — |
+| lab 6 | [lab06.ipynb](lab%206/lab06.ipynb) | [lab06_summary.md](lab%206/lab06_summary.md) |
+| lab 7 | [lab07_hog_ga.ipynb](lab%207/lab07_hog_ga.ipynb) | [explanation.md](lab%207/explanation.md) |
+| lab 9 | [Algos.ipynb](lab%209/Algos.ipynb) | [Algos_explanation.md](lab%209/Algos_explanation.md) |
+| lab 10 | [Regression_Comparison_FA23-BAI-045.ipynb](lab%2010/Regression_Comparison_FA23-BAI-045.ipynb) | [Regression_Report_FA23-BAI-045.md](lab%2010/Regression_Report_FA23-BAI-045.md) |
+| lab 12 | [cnn_lab .ipynb](lab%2012/cnn_lab%20.ipynb) | [CNN_Lab_Report.md](lab%2012/CNN_Lab_Report.md) |
+| lab 13 | [Lab13_ViT_vs_CNN_FA23-BAI-045.ipynb](lab%2013/Lab13_ViT_vs_CNN_FA23-BAI-045.ipynb) | [Lab13_Coding_Report_FA23-BAI-045.md](lab%2013/Lab13_Coding_Report_FA23-BAI-045.md) |
+| lab mid | [FA23_BAI_045_Muhammad_Majid_Ali_LabMid.ipynb](lab%20mid/FA23_BAI_045_Muhammad_Majid_Ali_LabMid.ipynb) | [FA23_BAI_045_HOG_SIFt_.md](lab%20mid/FA23_BAI_045_HOG_SIFt_.md) |
+
+Lab 8 and Lab 11 are not present in this repository. Lab numbers follow the submitted coursework.
 
 ---
 
@@ -238,6 +244,26 @@ Applied preprocessing + edge detection pipelines to 5 dermoscopy skin lesion ima
 - Future improvement: DullRazor hair removal, U-Net segmentation (ISIC-trained), adaptive threshold selection
 
 ---
+
+## Lab 9 — House Price Prediction
+
+Compare six regression algorithms on California Housing, with preprocessing, evaluation and a written explanation. See the Lab Index for files.
+
+## Lab 10 — Regression Algorithm Comparison
+
+House-price regression notebook and coding report, including feature engineering and a shared train/test split for comparison.
+
+## Lab 12 — Convolutional Neural Networks
+
+CNN implementation notebook and accompanying lab report.
+
+## Lab 13 — Vision Transformer vs. CNN
+
+Compare a Vision Transformer and a CNN on CIFAR-10 with a reproducible seed of 45. The coding report includes setup and execution instructions.
+
+## Midterm Lab — HOG and SIFT
+
+Midterm notebook and HOG/SIFT viva notes are available in `lab mid/`.
 
 ## Dependencies
 
