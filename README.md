@@ -10,27 +10,27 @@
 
 | Lab | Notebook | Report / explanation |
 |---|---|---|
-| lab 1 | [lab_1.ipynb](lab%201/lab_1.ipynb) | [results_explanation.md](lab%201/results_explanation.md) |
-| lab 2 | [lab 2.ipynb](lab%202/lab%202.ipynb) | [explanation.md](lab%202/explanation.md) |
-| LAB 3 | [lab_3.ipynb](LAB%203/lab_3.ipynb) | [Lab_03_Report.md](LAB%203/Lab_03_Report.md) |
-| lab 4 | [canny-edge-det-on-skin-lesion.ipynb](lab%204/canny-edge-det-on-skin-lesion.ipynb) | [results.md](lab%204/results.md) |
-| lab 5 | [lab05.ipynb](lab%205/lab05.ipynb) | — |
-| lab 6 | [lab06.ipynb](lab%206/lab06.ipynb) | [lab06_summary.md](lab%206/lab06_summary.md) |
-| lab 7 | [lab07_hog_ga.ipynb](lab%207/lab07_hog_ga.ipynb) | [explanation.md](lab%207/explanation.md) |
-| lab 9 | [Algos.ipynb](lab%209/Algos.ipynb) | [Algos_explanation.md](lab%209/Algos_explanation.md) |
+| lab 01 | [lab_1.ipynb](lab%2001/lab_1.ipynb) | [results_explanation.md](lab%2001/results_explanation.md) |
+| lab 02 | [lab 2.ipynb](lab%2002/lab%202.ipynb) | [explanation.md](lab%2002/explanation.md) |
+| lab 03 | [lab_3.ipynb](lab%2003/lab_3.ipynb) | [Lab_03_Report.md](lab%2003/Lab_03_Report.md) |
+| lab 04 | [canny-edge-det-on-skin-lesion.ipynb](lab%2004/canny-edge-det-on-skin-lesion.ipynb) | [results.md](lab%2004/results.md) |
+| lab 05 | [lab05.ipynb](lab%2005/lab05.ipynb) | — |
+| lab 06 | [lab06.ipynb](lab%2006/lab06.ipynb) | [lab06_summary.md](lab%2006/lab06_summary.md) |
+| lab 07 | [lab07_hog_ga.ipynb](lab%2007/lab07_hog_ga.ipynb) | [explanation.md](lab%2007/explanation.md) |
+| lab 09 | [Algos.ipynb](lab%2009/Algos.ipynb) | [Algos_explanation.md](lab%2009/Algos_explanation.md) |
 | lab 10 | [Regression_Comparison_FA23-BAI-045.ipynb](lab%2010/Regression_Comparison_FA23-BAI-045.ipynb) | [Regression_Report_FA23-BAI-045.md](lab%2010/Regression_Report_FA23-BAI-045.md) |
 | lab 12 | [cnn_lab .ipynb](lab%2012/cnn_lab%20.ipynb) | [CNN_Lab_Report.md](lab%2012/CNN_Lab_Report.md) |
 | lab 13 | [Lab13_ViT_vs_CNN_FA23-BAI-045.ipynb](lab%2013/Lab13_ViT_vs_CNN_FA23-BAI-045.ipynb) | [Lab13_Coding_Report_FA23-BAI-045.md](lab%2013/Lab13_Coding_Report_FA23-BAI-045.md) |
 | lab mid | [FA23_BAI_045_Muhammad_Majid_Ali_LabMid.ipynb](lab%20mid/FA23_BAI_045_Muhammad_Majid_Ali_LabMid.ipynb) | [FA23_BAI_045_HOG_SIFt_.md](lab%20mid/FA23_BAI_045_HOG_SIFt_.md) |
 
-Lab 8 and Lab 11 are not present in this repository. Lab numbers follow the submitted coursework.
+Lab 8 is the midterm, kept in `lab mid/`. There is no Lab 11 in this coursework.
 
 ---
 
 ## Lab 1 — Transfer Learning for Skin-Lesion Classification
 
-**Notebook:** `lab 1/lab_1.ipynb`  
-**Report:** `lab 1/results_explanation.md`
+**Notebook:** `lab 01/lab_1.ipynb`  
+**Report:** `lab 01/results_explanation.md`
 
 ### Overview
 Explored 8 pretrained ImageNet models for 7-class skin-lesion classification on the **HAM10000** dataset (10,015 dermoscopic images). Used a two-phase fine-tuning strategy: freeze backbone + train head (Phase 1), then unfreeze all layers and fine-tune end-to-end (Phase 2). Employed weighted random sampling, label smoothing, cosine annealing, and mixed-precision training.
@@ -63,8 +63,8 @@ Explored 8 pretrained ImageNet models for 7-class skin-lesion classification on 
 
 ## Lab 2 — Effect of Image Filtering on Classification
 
-**Notebook:** `lab 2/lab 2.ipynb`  
-**Report:** `lab 2/explanation.md`
+**Notebook:** `lab 02/lab 2.ipynb`  
+**Report:** `lab 02/explanation.md`
 
 ### Overview
 Investigated how 5 spatial-domain image filters (Average, Gaussian, Median, Sharpening, Sobel) affect the classification performance of the top 3 models from Lab 1 on the **HAM10000** dataset.
@@ -87,8 +87,8 @@ Investigated how 5 spatial-domain image filters (Average, Gaussian, Median, Shar
 
 ## LAB 3 — Edge Detection Techniques & Classification Impact
 
-**Notebook:** `LAB 3/lab_3.ipynb`  
-**Report:** `LAB 3/Lab_03_Report.md`
+**Notebook:** `lab 03/lab_3.ipynb`  
+**Report:** `lab 03/Lab_03_Report.md`
 
 ### Overview
 Systematic study of classical edge detectors (Sobel, Prewitt, Laplacian, LoG, Canny) and their effect on classification when used as the input representation vs. raw images. Tested on SVM, Random Forest, KNN, ResNet101, and DenseNet121.
@@ -118,7 +118,7 @@ Systematic study of classical edge detectors (Sobel, Prewitt, Laplacian, LoG, Ca
 
 ## Lab 5 — Feature Extraction & Dimensionality Reduction
 
-**Notebook:** `lab 5/lab05.ipynb`
+**Notebook:** `lab 05/lab05.ipynb`
 
 ### Overview
 Explored classical and learned feature extraction methods paired with dimensionality reduction techniques for image classification. Covers HOG, LBP, SIFT features combined with PCA and LDA dimensionality reduction, evaluated on downstream classifiers.
@@ -127,8 +127,8 @@ Explored classical and learned feature extraction methods paired with dimensiona
 
 ## Lab 6 — Landmark Recognition Using SIFT
 
-**Notebook:** `lab 6/lab06.ipynb`  
-**Summary:** `lab 6/lab06_summary.md`
+**Notebook:** `lab 06/lab06.ipynb`  
+**Summary:** `lab 06/lab06_summary.md`
 
 ### Overview
 Built an automated landmark recognition and localization system using **Scale-Invariant Feature Transform (SIFT)**. The system matches a query photo against a 5-landmark reference database (Eiffel Tower, Taj Mahal, Great Wall, Statue of Liberty, Colosseum) and localizes the matched region using homography.
@@ -164,8 +164,8 @@ Query Image → SIFT Extraction → BF Matching (KNN + Lowe's Ratio Test)
 
 ## Lab 7 — HOG + Genetic Algorithm Feature Selection
 
-**Notebook:** `lab 7/lab07_hog_ga.ipynb`  
-**Explanation:** `lab 7/explanation.md`
+**Notebook:** `lab 07/lab07_hog_ga.ipynb`  
+**Explanation:** `lab 07/explanation.md`
 
 ### Overview
 Applied **Histogram of Oriented Gradients (HOG)** feature extraction to BloodMNIST (8-class blood cell classification) and used a **Genetic Algorithm (GA)** to select an optimal subset of HOG features. Goal: maintain classification performance while reducing feature dimensionality by ~50%.
@@ -209,8 +209,8 @@ Applied **Histogram of Oriented Gradients (HOG)** feature extraction to BloodMNI
 
 ## Lab 4 — Canny Edge Detection on Skin Lesion Images
 
-**Notebook:** `lab 4/canny-edge-det-on-skin-lesion.ipynb`  
-**Results:** `lab 4/results.md`
+**Notebook:** `lab 04/canny-edge-det-on-skin-lesion.ipynb`  
+**Results:** `lab 04/results.md`
 
 ### Overview
 Applied preprocessing + edge detection pipelines to 5 dermoscopy skin lesion images. Goal: segment lesion boundaries using Canny and Sobel detectors after various spatial filters, and quantify edge quality and segmentation accuracy.
